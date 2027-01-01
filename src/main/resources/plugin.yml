@@ -1,0 +1,8 @@
+name: PandaPlugin
+version: 0.1.0
+main: io.github.realcloudypanda.plugin.PandaPlugin
+api-version: "1.20"
+commands:
+  playtime:
+    description: Shows how long you have played on this server
+    usage: /playtime
